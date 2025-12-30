@@ -1,0 +1,38 @@
+# SMS Spam Classifier - Required Dependencies
+# ============================================
+
+# Core Data Science Libraries
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Machine Learning
+scikit-learn>=1.0.0
+
+# Natural Language Processing
+nltk>=3.6.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+wordcloud>=1.8.0
+
+# Web Application
+streamlit>=1.20.0
+
+# Model Serialization (included in Python standard library)
+# pickle - No installation needed
+
+# Optional: For better performance
+# joblib>=1.0.0
+
+# Installation Instructions:
+# --------------------------
+# 1. Create virtual environment (recommended):
+#    python -m venv venv
+#    source venv/bin/activate  # On Windows: venv\Scripts\activate
+#
+# 2. Install all dependencies:
+#    pip install -r requirements.txt
+#
+# 3. Download NLTK data (run once):
+#    python -c "import nltk; nltk.download('punkt'); nltk.download('stopwords')"
